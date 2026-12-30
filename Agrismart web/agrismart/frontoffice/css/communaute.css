@@ -1,0 +1,40 @@
+/* ==========================================================
+   AgriSmart - Styles spécifiques au module Communauté
+   Scopés pour ne jamais écraser Bootstrap 5 ni le template principal.
+   ========================================================== */
+.hover-lift {
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .65rem 1.5rem rgba(23, 53, 42, .12) !important;
+}
+.comm-thumb {
+    height: 170px;
+    overflow: hidden;
+    background: #eef5f0;
+}
+.comm-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.comm-emoji {
+    font-size: 3.5rem;
+}
+.comm-hero-cta {
+    background: rgba(255, 255, 255, .15);
+    border: 1px solid rgba(255, 255, 255, .45);
+    color: #fff;
+}
+.comm-hero-cta:hover {
+    background: #fff;
+    color: var(--primary, #2C7A46);
+}
+.comm-article-img {
+    max-height: 400px;
+    object-fit: cover;
+}
+.comm-prewrap {
+    white-space: pre-wrap;
+}
